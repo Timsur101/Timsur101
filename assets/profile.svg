@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="210" viewBox="0 0 1000 210" role="img" aria-labelledby="name">
+<title id="name">Timofey Surin — Python Backend Developer</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#0c1525"/><stop offset="1" stop-color="#122942"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#12304d" stop-opacity="0"/><stop offset=".35" stop-color="#4f98ec"/><stop offset=".7" stop-color="#65f0d7"/><stop offset="1" stop-color="#879ffa"/></linearGradient>
+<clipPath id="frame"><rect width="1000" height="210" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1000" height="210" fill="url(#bg)"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.6">
+<path d="M425 170 C580 195 610 -145 735 72 S920 -50 1050 10"/>
+<path d="M425 173 C580 189 610 -138 735 75 S920 -41 1050 15"/>
+<path d="M425 176 C580 183 610 -131 735 78 S920 -32 1050 20"/>
+<path d="M425 179 C580 177 610 -124 735 81 S920 -23 1050 25"/>
+<path d="M425 182 C580 171 610 -117 735 84 S920 -14 1050 30"/>
+<path d="M425 185 C580 165 610 -110 735 87 S920 -5 1050 35"/>
+<path d="M425 188 C580 159 610 -103 735 90 S920 4 1050 40"/>
+<path d="M425 191 C580 153 610 -96 735 93 S920 13 1050 45"/>
+<path d="M425 194 C580 147 610 -89 735 96 S920 22 1050 50"/>
+<path d="M425 197 C580 141 610 -82 735 99 S920 31 1050 55"/>
+<path d="M425 200 C580 135 610 -75 735 102 S920 40 1050 60"/>
+<path d="M425 203 C580 129 610 -68 735 105 S920 49 1050 65"/>
+<path d="M425 206 C580 123 610 -61 735 108 S920 58 1050 70"/>
+<path d="M425 209 C580 117 610 -54 735 111 S920 67 1050 75"/>
+<path d="M425 212 C580 111 610 -47 735 114 S920 76 1050 80"/>
+<path d="M425 215 C580 105 610 -40 735 117 S920 85 1050 85"/>
+<path d="M425 218 C580 99 610 -33 735 120 S920 94 1050 90"/>
+<path d="M425 221 C580 93 610 -26 735 123 S920 103 1050 95"/>
+<path d="M425 224 C580 87 610 -19 735 126 S920 112 1050 100"/>
+<path d="M425 227 C580 81 610 -12 735 129 S920 121 1050 105"/>
+<path d="M425 230 C580 75 610 -5 735 132 S920 130 1050 110"/>
+<path d="M425 233 C580 69 610 2 735 135 S920 139 1050 115"/>
+<path d="M425 236 C580 63 610 9 735 138 S920 148 1050 120"/>
+<path d="M425 239 C580 57 610 16 735 141 S920 157 1050 125"/>
+<path d="M425 242 C580 51 610 23 735 144 S920 166 1050 130"/>
+<path d="M425 245 C580 45 610 30 735 147 S920 175 1050 135"/>
+<path d="M425 248 C580 39 610 37 735 150 S920 184 1050 140"/>
+<path d="M425 251 C580 33 610 44 735 153 S920 193 1050 145"/>
+<path d="M425 254 C580 27 610 51 735 156 S920 202 1050 150"/>
+<path d="M425 257 C580 21 610 58 735 159 S920 211 1050 155"/>
+<path d="M425 260 C580 15 610 65 735 162 S920 220 1050 160"/>
+<path d="M425 263 C580 9 610 72 735 165 S920 229 1050 165"/>
+<path d="M425 266 C580 3 610 79 735 168 S920 238 1050 170"/>
+<path d="M425 269 C580 -3 610 86 735 171 S920 247 1050 175"/>
+<path d="M425 272 C580 -9 610 93 735 174 S920 256 1050 180"/>
+<path d="M425 275 C580 -15 610 100 735 177 S920 265 1050 185"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="46" y="106" fill="#f3f8ff" font-weight="700" font-size="66" letter-spacing="-2">Timofey Surin</text>
+<text x="49" y="155" fill="#79e7d5" font-size="25" letter-spacing="1.1">Python Backend Developer</text>
+</g></g></svg>
