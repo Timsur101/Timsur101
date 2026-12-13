@@ -1,12 +1,20 @@
-# Тимофей Сурин
+<img src="./assets/profile.svg" width="100%" alt="Timofey Surin — Python Backend Developer">
 
-Python backend: FastAPI · SQLAlchemy · PostgreSQL · Celery · Docker · pytest
+I build Python APIs and Telegram bots, then deploy them on my own Linux server. I’m currently building a practice tracker that records each attempt, how long it took and where I got stuck.
 
-Студент МИРЭА (программная инженерия, выпуск 2027). Ищу стажировку или работу Python-бэкендером в Москве.
+I study Software Engineering at MIREA and graduate in 2027. **Open to internships and junior backend roles** in Moscow or remotely.
 
-**Проекты:**
-- [Proxy Service](https://github.com/Timsur101/intern) — тестовое задание на стажировку: FastAPI, Celery, Docker Compose
-- [Task Manager API](https://github.com/Timsur101/task-manager) — REST API с JWT: FastAPI, SQLAlchemy, PostgreSQL
-- [RAG-бот](https://github.com/Timsur101/rag-bot) — Telegram-бот по документам: LangChain, OpenAI, FAISS
+[Telegram ↗](https://t.me/akrobatushka) · [LeetCode ↗](https://leetcode.com/u/timsur101/)
 
-Telegram: @akrobatushka
+## Selected projects
+
+| Project | What I built |
+| :--- | :--- |
+| **[Proxy Service](https://github.com/Timsur101/intern)** | A registration API and dashboard for a desktop proxy client. A Celery worker emails the connection key in the background. <br> `FastAPI` `Celery` `Docker Compose` |
+| **[Task Manager](https://github.com/Timsur101/task-manager)** | A REST API that lets users create and update tasks while keeping each account’s tasks private. <br> `PostgreSQL` `SQLAlchemy` `JWT` `pytest` |
+| **[Document Q&A](https://github.com/Timsur101/rag-bot)** | A Telegram bot that searches uploaded text for relevant passages and uses them to answer questions. <br> `FAISS` `OpenAI` `Telegram` |
+| **[Sentiment API](https://github.com/Timsur101/sentiment-api)** | An API that classifies Russian and English text as positive, neutral or negative and returns a confidence score. <br> `Hugging Face` `XLM-RoBERTa` |
+
+## Algorithms
+
+<a href="https://leetcode.com/u/timsur101/"><img src="https://leetcard.jacoblin.cool/timsur101?theme=dark&amp;font=Inter" width="500" alt="View timsur101’s problem-solving stats on LeetCode"></a>
