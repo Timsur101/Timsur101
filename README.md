@@ -1,4 +1,4 @@
-<img src="./assets/profile.svg" width="100%" alt="Timofey Surin — Python Backend Developer">
+<img src="./assets/pacific.svg" width="100%" alt="Timofey Surin — Python Backend Developer">
 
 I build Python APIs and Telegram bots, then deploy them on my own Linux server. I’m currently building a practice tracker that records each attempt, how long it took and where I got stuck.
 
