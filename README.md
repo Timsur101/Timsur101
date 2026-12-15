@@ -1,6 +1,6 @@
 <img src="./assets/pacific.svg" width="100%" alt="Timofey Surin — Python Backend Developer">
 
-I build Python APIs and Telegram bots, then deploy them on my own Linux server. I’m currently building a practice tracker that records each attempt, how long it took and where I got stuck.
+My main project right now is a personal AI agent I’m building from scratch in Python on my own Linux server. The idea is to send it a Telegram message to set a reminder, add an event to my calendar, or book a table.
 
 I study Software Engineering at MIREA and graduate in 2027. **Open to internships and junior backend roles** in Moscow or remotely.
 
